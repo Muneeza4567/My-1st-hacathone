@@ -1,0 +1,52 @@
+.btn{
+    background-color:#7C4EE4;
+}
+.link{
+    color: #7C4EE4 !important;
+}
+.btn:hover{
+    background-color:#7C4EE4;
+}
+.hero-sec{
+    background-color: #7C4EE4;
+    width: 100%;
+}
+.hero-sec2{
+    width: 100%;
+}
+.btn1{
+   border: #7C4EE4 solid 2px;
+    color: #7C4EE4;
+}
+.btn1:hover{
+   border: #7C4EE4 solid 2px;
+    color: #7C4EE4;
+}
+.para{
+    color: #7C4EE4 !important;
+}
+.cards-sec{
+    border: none;
+}
+.card2{
+    border:0;
+}
+.email-sec{
+background-color: #7C4EE4;
+
+}
+.btn2{
+    border: white solid 2px;
+}
+.btn2:hover{
+    border: white solid 2px;
+}
+.footer-link{
+    border-bottom: #7C4EE4 solid 4px !important;
+}
+.footer-img{
+    justify-content: center !important;
+}
+.card-sec{
+    width: 100%;
+}
